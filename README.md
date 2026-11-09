@@ -2,7 +2,11 @@
 
 # Hi, I'm Otis Powell
 
-I'm a **Software & Data Engineer** working on energy-system software: interactive data visualisation, AI assistants for energy modelling, PLEXOS and PyPSA data pipelines, and the websites that make that work understandable. I work across Python, SQL, TypeScript, Next.js and applied LLM tooling.
+I'm a **full-stack developer and data engineer**. I build websites, member portals, dashboards and automations for small teams, including API connections and AI integration.
+
+My energy work includes interactive data visualisation, AI assistants for energy modelling, and PLEXOS and PyPSA data pipelines. I work across Python, SQL, TypeScript, React and Next.js.
+
+**[View my portfolio and services](https://otispowell.co.uk/)** for project examples, service scopes and starting prices.
 
 Open to engineering roles, freelance projects and collaboration.
 
@@ -26,6 +30,16 @@ Nohm helps energy analysts build a scenario, assess its economics and explain th
 - **Hosted pilot infrastructure**: a deny-by-default gateway, Postgres with pgvector on a private network, Terraform, a threat model and release acceptance tests.
 
 The application itself runs as a [hosted pilot](https://nohm-pilot.terajouleenergy.com/). Sign-in is limited to Terajoule accounts, so the public website above is the part you can explore.
+
+### [Melanation: Member portal](https://otispowell.co.uk/project-melanation)
+*Unpaid community project · website, member area and bookings*
+
+Built end to end, with member sign-in, a booking workflow and admin tools. The case study explains the project and includes a preview using illustrative account activity.
+
+### [Python automation demonstration](https://otispowell.co.uk/project-automation)
+*Synthetic demonstration · Python and SQLite*
+
+A CSV-to-SQLite workflow that validates submissions, skips duplicates and flags conflicting changes. After a simulated interruption, replaying the input saves the expected records once. Eight automated tests pass. This is a local demonstration using synthetic data; it does not demonstrate live API connections or client results.
 
 ### [Passport Powell](https://www.passportpowell.com)
 *Personal project · Next.js, React, Three.js, Supabase*
@@ -51,6 +65,6 @@ A website for fantasy writer Musu K. Powell. A story-led homepage introduces her
 
 ## Get in touch
 
-For engineering roles, projects or collaboration: **[LinkedIn](https://www.linkedin.com/in/otispowell/)**.
+For projects, see **[my services](https://otispowell.co.uk/services)** or contact me through **[LinkedIn](https://www.linkedin.com/in/otispowell/)**. I'm also open to engineering roles and collaboration.
 
-Based in the United Kingdom · [passportpowell.com](https://www.passportpowell.com)
+Based in the United Kingdom · [otispowell.co.uk](https://otispowell.co.uk/)
