@@ -32,7 +32,7 @@ Nohm helps energy analysts build a scenario, assess its economics and explain th
 The application itself runs as a [hosted pilot](https://nohm-pilot.terajouleenergy.com/). Sign-in is limited to Terajoule accounts, so the public website above is the part you can explore.
 
 ### [Melanation: Member portal](https://otispowell.co.uk/project-melanation)
-*Unpaid community project · website, member area and bookings*
+*Client project · website, member area and bookings*
 
 Built end to end, with member sign-in, a booking workflow and admin tools. The case study explains the project and includes a preview using illustrative account activity.
 
