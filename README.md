@@ -8,7 +8,7 @@ I'm a UK full-stack developer and data engineer in Staffordshire. I build websit
 - **[EV vs ICE Intelligence Lab](https://github.com/passportpowell/EV-vs-ICE-Intelligence-Lab-Full-Stack-AI-Data-Product)** ([case study](https://otispowell.co.uk/project-ev-lab) · [live demo](https://ev-vs-ice-intelligence-lab-full-sta.vercel.app)): public Python/SQLite data pipeline and Next.js dashboard comparing UK vehicle running costs and emissions using DESNZ fuel data, with CI, end-to-end tests and CodeQL.
 - **[Melanation member portal](https://otispowell.co.uk/project-melanation)**: community website and member portal built end to end, with member sign-in, a booking workflow and admin tools (unpaid community project; screenshots use illustrative account activity).
 
-[Services and fixed starting prices](https://otispowell.co.uk/services) · [All project examples](https://otispowell.co.uk/work) · [LinkedIn](https://www.linkedin.com/in/otispowell/)
+[CV and experience (plain text for recruiters and AI tools)](https://passportpowell.github.io/) · [Services and fixed starting prices](https://otispowell.co.uk/services) · [All project examples](https://otispowell.co.uk/work) · [LinkedIn](https://www.linkedin.com/in/otispowell/)
 
 Open to freelance projects, engineering roles and collaboration.
 
